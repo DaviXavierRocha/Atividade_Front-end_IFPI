@@ -1,0 +1,67 @@
+/* ====================== RESET E CONFIGURAÇÕES GERAIS ====================== */
+* {
+    margin: 0;                    /* Remove todas as margens padrão */
+    padding: 0;                   /* Remove todos os paddings padrão */
+    box-sizing: border-box;       /* Inclui padding e border no cálculo da largura */
+}
+
+
+/* ============================== HEADER ============================== */
+header {
+    background-color: blueviolet;         /* Cor principal da marca */
+    padding: 1.5rem 1rem;                 /* Espaço interno (top/bottom e left/right) */
+    text-align: center;                   /* Centraliza o texto */
+    color: white;                         /* Texto branco para contraste */
+    box-shadow: 0 4px 15px rgba(0,0,0,0.2); /* Sombra suave para dar profundidade */
+}
+
+header h1 {
+    font-size: 2rem;              /* Tamanho grande para o título */
+    margin-bottom: 1rem;          /* Espaço abaixo do título */
+}
+
+/* ============================== NAVBAR ============================== */
+.navbar {
+    display: flex;                        /* Alinha os links na horizontal */
+    justify-content: center;             /* Centraliza os links */
+    flex-wrap: wrap;                      /* Quebra a linha em telas pequenas */
+    gap: 12px;                            /* Espaço entre os botões */
+    padding: 12px;                        /* Espaço interno da barra */
+    background: white;                    /* Fundo branco */
+    border: 3px solid #000;               /* Borda preta grossa (estilo "brutalista") */
+    border-radius: 12px;                  /* Cantos arredondados */
+    max-width: 95%;                       /* Não ocupa 100% da tela (fica mais bonito) */
+    margin: 0 auto;                       /* Centraliza horizontalmente */
+}
+
+.navbar a {
+    padding: 12px 20px;                   /* Espaço interno dos links */
+    font-weight: 600;                     /* Texto semi-negrito */
+    text-decoration: none;                /* Remove sublinhado */
+    color: blueviolet;                    /* Cor do texto = cor da marca */
+    border: 2px solid #000;               /* Borda preta em cada link */
+    border-radius: 10px;                  /* Cantos arredondados */
+    transition: all 0.4s ease;            /* Animação suave em tudo */
+    white-space: nowrap;                  /* Impede quebra de linha dentro do link */
+}
+
+.navbar a:hover {
+    background-color: #000;               /* Fundo preto ao passar o mouse */
+    color: white;                         /* Texto branco */
+    transform: translateY(-2px);          /* Leve "levantada" no botão */
+}
+
+
+
+
+
+/* =============================== FOOTER =============================== */
+footer {
+    background-color: blueviolet;
+    color: white;
+    text-align: center;
+    padding: 1.2rem;
+    font-size: 0.9rem;
+    margin-top: auto;                     /* Garante que fique sempre embaixo */
+}
+

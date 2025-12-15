@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Página de Login</title>
+    <!-- Importa o arquivo CSS externo (o nome tem que bater exatamente) -->
+    <link rel="stylesheet" href="Login.css">
+    <!-- Pré-conexão com o Google Fonts (melhora a velocidade de carregamento da fonte) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <!-- Importa a fonte Inter (muito usada em 2025 - moderna e legível) -->
+    <!-- pesos 400 (normal), 500 (médio), 600 (semi-bold), 700 (bold) -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet"> 
+    <!-- Dica extra: você pode adicionar um favicon aqui -->
+    <!-- <link rel="icon" href="favicon.ico" type="image/x-icon"> -->
+</head>
+<body>
+    <header>
+        <h1>Página de Login</h1>
+        <nav class="navbar">
+            <a href="#">Home</a>
+            <a href="#">Loja</a>
+            <a href="../Cadastro/Cadastro.html">Cadastro</a>
+            <a href="#">Login</a>
+            <a href="#">Sair</a>
+        </nav>
+    </header>
+
+    <main>
+        <section>
+            <h3>Login</h3>
+            <form action="" method="post">
+                <label for="usuario">Usuário:</label>
+                <input type="text" id="usuario" name="usuario" required>
+
+                <label for="senha">Senha:</label>
+                <input type="password" id="senha" name="senha" required>
+
+                <div class="divForm">
+                    <input type="checkbox" id="ficarLogado" name="ficarLogado">
+                    <label for="ficarLogado">Permanecer logado</label>
+                </div>
+
+                <div class="divForm2">
+                    <button type="submit" class="BtLogin">Entrar</button>
+                    <button type="reset" class="BtReset">Limpar</button>
+                </div>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>© 2025 Todos os direitos reservados</p>
+    </footer>
+</body>
+</html>
